@@ -1,0 +1,40 @@
+# dependencies
+node_modules/
+
+# backend local data / secrets
+backend/data/
+backend/uploads/
+backend/.env
+.env
+.env.*
+!.env.example
+
+# Expo / React Native
+app/.expo/
+app/ios/
+
+# Android build outputs and machine-specific files
+app/android/.gradle/
+app/android/build/
+app/android/app/build/
+app/android/app/.cxx/
+app/android/.cxx/
+app/android/local.properties
+app/android/.idea/
+*.iml
+
+# signing keys — never commit
+*.keystore
+*.jks
+*.p12
+keystore.properties
+
+# build artifacts and logs
+*.apk
+*.aab
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
